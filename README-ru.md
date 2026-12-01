@@ -1,8 +1,26 @@
-<h1 align="center">Шпаргалка по Vim</h1>
+<div align="center">
 
-<p align="center">
-  <a href="./README.md">English</a> | <a href="./README-ru.md">Русский</a>
-</p>
+<img src="docs/assets/logo.svg" width="88" height="88" alt="Vim Cheat Sheet icon">
+
+<h1>Шпаргалка по Vim</h1>
+
+**Меньше поиска. Больше редактирования.**
+
+Практический справочник команд Vim с понятными объяснениями и примерами.<br>От первых команд до макросов и настройки редактора.
+
+[![ОТКРЫТЬ ШПАРГАЛКУ](https://img.shields.io/badge/%D0%9E%D0%A2%D0%9A%D0%A0%D0%AB%D0%A2%D0%AC%20%D0%A8%D0%9F%D0%90%D0%A0%D0%93%D0%90%D0%9B%D0%9A%D0%A3-019833?style=for-the-badge)](#выход-сохранение-и-работа-с-файлами)
+
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Languages EN and RU](https://img.shields.io/badge/languages-EN%20%2F%20RU-019833)
+![Reference](https://img.shields.io/badge/type-cheat%20sheet-555)
+
+[English](README.md) · [Русский](README-ru.md)
+
+[Навигация](#навигация) · [Редактирование](#редактирование) · [Поиск](#поиск) · [Макросы](#макросы) · [Настройки](#настройки-vimrc)
+
+</div>
+
+---
 
 Команды Vim чувствительны к регистру. `Shift+n` означает заглавную `N`, а не строчную `n`. Пробелы между сочетаниями обозначают последовательные нажатия, а не клавишу пробела. Если не указано иное, команды вводятся в обычном режиме (`Esc`); после команд, начинающихся с `:`, `/` или `?`, нажмите `Enter`.
 

@@ -1,8 +1,26 @@
-<h1 align="center">Vim cheat sheet</h1>
+<div align="center">
 
-<p align="center">
-  <a href="./README.md">English</a> | <a href="./README-ru.md">Русский</a>
-</p>
+<img src="docs/assets/logo.svg" width="88" height="88" alt="Vim Cheat Sheet icon">
+
+<h1>Vim Cheat Sheet</h1>
+
+**Less searching. More editing.**
+
+A practical Vim command reference with clear explanations and examples.<br>From essential commands to macros and editor configuration.
+
+[![OPEN CHEAT SHEET](https://img.shields.io/badge/OPEN%20CHEAT%20SHEET-019833?style=for-the-badge)](#exit-saving-and-file-editing)
+
+[![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Languages EN and RU](https://img.shields.io/badge/languages-EN%20%2F%20RU-019833)
+![Reference](https://img.shields.io/badge/type-cheat%20sheet-555)
+
+[English](README.md) · [Русский](README-ru.md)
+
+[Navigation](#navigation) · [Editing](#editing) · [Search](#search) · [Macros](#macros) · [Configuration](#configuration-vimrc)
+
+</div>
+
+---
 
 Vim commands are case-sensitive. `Shift+n` means uppercase `N`, not lowercase `n`. Spaces between key combinations indicate consecutive key presses, not the Space key. Unless stated otherwise, commands are entered in Normal mode (`Esc`); press `Enter` after commands starting with `:`, `/` or `?`.
 
