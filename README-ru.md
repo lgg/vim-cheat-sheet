@@ -475,4 +475,3 @@ echo $VISUAL
 ## Лицензия
 
 * [MIT](./LICENSE) — для собственных материалов и изменений этого репозитория.
-* Основано на [репозитории zualex](https://github.com/zualex/vim-cheat-sheet).

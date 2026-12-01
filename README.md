@@ -473,4 +473,3 @@ For those who want a development environment based on Neovim without configuring
 ## License
 
 * [MIT](./LICENSE) — for this repository's own material and contributions.
-* Based on the [zualex repository](https://github.com/zualex/vim-cheat-sheet).
