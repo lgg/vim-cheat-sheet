@@ -151,7 +151,7 @@ The system clipboard requires a Vim build with clipboard support and access to t
 - If support is missing, install a suitable Vim build. For example, on Ubuntu/Debian: `sudo apt install vim-gtk3`.
 - To use the system clipboard by default, add `set clipboard=unnamedplus` to `.vimrc`.
 - Over SSH or without a graphical session, clipboard access may need additional configuration.
-- Read more: [Vim clipboard help](https://vimhelp.org/gui_x11.txt.html#x11-clipboard).
+- Read more: [Vim clipboard help](https://vimhelp.org/gui_x11.txt.html#quoteplus).
 
 ## Search
 
