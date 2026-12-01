@@ -1,6 +1,8 @@
-# Vim cheat sheet
+<h1 align="center">Vim cheat sheet</h1>
 
-[English](./README.md) | [Русский](./README-ru.md)
+<p align="center">
+  <a href="./README.md">English</a> | <a href="./README-ru.md">Русский</a>
+</p>
 
 Vim commands are case-sensitive. `Shift+n` means uppercase `N`, not lowercase `n`. Spaces between key combinations indicate consecutive key presses, not the Space key. Unless stated otherwise, commands are entered in Normal mode (`Esc`); press `Enter` after commands starting with `:`, `/` or `?`.
 
